@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/navyajain12/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/navyajain12/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/navyajain12/LeetCode/tree/master/0022-generate-parentheses) |
+| [3894-traffic-signal-color](https://github.com/navyajain12/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/navyajain12/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/navyajain12/LeetCode/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/navyajain12/LeetCode/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/navyajain12/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -107,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/navyajain12/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/navyajain12/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
